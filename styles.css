@@ -173,7 +173,7 @@ section[id]{scroll-margin-top:78px}
 
 /* the vehicle: inline line art, animated in CSS only, flipped for RTL */
 .row__anim{flex:none;width:118px;height:59px;display:block;color:rgba(233,240,249,.85)}
-.row__anim *{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;
+.row__anim *{fill:none;stroke:currentColor;stroke-width:1;stroke-linecap:round;
   stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .row__anim .f{fill:rgba(255,255,255,.06)}
 .row__anim .g{stroke:var(--gold)}
