@@ -52,7 +52,7 @@ const FA = {
   'Rail': 'ریلی',
   'Cargo rail services': 'خدمات حمل ریلی بار',
   'We handle rail shipments mainly from Turkey and China, conventionally and containerised, and also combined multimodal services.':
-    'حمل ریلی را عمدتاً از ترکیه و چین، به‌صورت متعارف و کانتینری، و نیز سرویس‌های ترکیبی چندوجهی انجام می‌دهیم.',
+    'حمل ریلی را عمدتاً از ترکیه و چین، به‌صورت متعارف و کانتینری، و همچنین سرویس‌های ترکیبی چندوجهی انجام می‌دهیم.',
   'Containerised': 'کانتینری',
   'Conventional': 'متعارف',
   'Land bridge': 'پل زمینی',
