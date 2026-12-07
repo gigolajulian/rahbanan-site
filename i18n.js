@@ -43,6 +43,7 @@ const FA = {
 
   /* ── services ── */
   'Transportation.': 'حمل‌ونقل.',
+  'Land, rail, air and sea, to and from Iran.': 'زمینی، ریلی، هوایی و دریایی، از و به ایران.',
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
@@ -303,6 +304,7 @@ const ZH = {
 
   /* ── services ── */
   'Transportation.': '运输。',
+  'Land, rail, air and sea, to and from Iran.': '陆运、铁路、空运和海运，往返伊朗。',
   'Land': '陆运',
   'FTL and LTL loads through Europe': '欧洲全境的整车与零担运输',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
