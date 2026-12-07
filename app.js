@@ -458,18 +458,25 @@ function worldMap(cv) {
     labels.sort((a, b) => (b.near - a.near) || (b.hq - a.hq) || (b.own - a.own));
     for (const l of labels) {
       const w = ctx.measureText(l.name).width, h = fs + 2, y = l.P.y - h / 2;
-      let x = l.P.x + gap, align = 'left', box = { x, y, w, h };
-      if (x + w > W - 6 || !clear(box, l.dot)) {          // try the other side
-        x = l.P.x - gap; align = 'right'; box = { x: x - w, y, w, h };
-        if (box.x < 6 || (!clear(box, l.dot) && !l.near && !l.hq)) continue;
-      }
-      placed.push(box);
-      ctx.textAlign = align;
+      // right, left, then above and below: a node squeezed between two
+      // neighbours on the corridor (Khorgos) still gets its name. Phones keep
+      // to the two sides, so their map stays calm.
+      const spots = [
+        { box: { x: l.P.x + gap, y, w, h },             tx: l.P.x + gap, ty: l.P.y + fs * .36, align: 'left' },
+        { box: { x: l.P.x - gap - w, y, w, h },         tx: l.P.x - gap, ty: l.P.y + fs * .36, align: 'right' },
+        { box: { x: l.P.x - w / 2, y: y - h - 4, w, h }, tx: l.P.x, ty: l.P.y + fs * .36 - h - 4, align: 'center' },
+        { box: { x: l.P.x - w / 2, y: y + h + 4, w, h }, tx: l.P.x, ty: l.P.y + fs * .36 + h + 4, align: 'center' },
+      ].slice(0, small ? 2 : 4).filter(s => s.box.x >= 6 && s.box.x + w <= W - 6 && s.box.y >= 4);
+      let spot = spots.find(s => clear(s.box, l.dot));
+      if (!spot && (l.near || l.hq)) spot = spots[0];     // these always get a name
+      if (!spot) continue;
+      placed.push(spot.box);
+      ctx.textAlign = spot.align;
       ctx.fillStyle = l.near ? '#e9f0f9'
                     : l.hq  ? 'rgba(233,240,249,.88)'
                     : l.own ? 'rgba(233,240,249,.62)'
                     :         'rgba(180,200,225,.46)';
-      ctx.fillText(l.name, x, l.P.y + fs * .36);
+      ctx.fillText(l.name, spot.tx, spot.ty);
     }
     ctx.globalAlpha = 1;
   }
