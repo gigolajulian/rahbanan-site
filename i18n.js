@@ -58,8 +58,8 @@ const FA = {
   'Land bridge': 'پل زمینی',
   'Air': 'هوایی',
   'Reliable air freight services': 'خدمات حمل هوایی مطمئن',
-  'Through our extensive network we ship in and out, connecting all major airports, with DDU, DDP and DAP terms, including express air freight services.':
-    'از طریق شبکهٔ گستردهٔ خود، واردات و صادرات را با اتصال به همهٔ فرودگاه‌های اصلی و با شرایط DDU، DDP و DAP، از جمله سرویس‌های هوایی اکسپرس، انجام می‌دهیم.',
+  'Through our extensive network we ship in and out, connecting all major airports, with DAP and DDP terms, including express air freight services.':
+    'از طریق شبکهٔ گستردهٔ خود، واردات و صادرات را با اتصال به همهٔ فرودگاه‌های اصلی و با شرایط DAP و DDP، از جمله سرویس‌های هوایی اکسپرس، انجام می‌دهیم.',
   'Airport to door': 'فرودگاه تا درب',
   'Sea': 'دریایی',
   'FCL and LCL services': 'سرویس‌های FCL و LCL',
@@ -319,8 +319,8 @@ const ZH = {
   'Land bridge': '陆桥',
   'Air': '空运',
   'Reliable air freight services': '可靠的空运服务',
-  'Through our extensive network we ship in and out, connecting all major airports, with DDU, DDP and DAP terms, including express air freight services.':
-    '依托广泛的网络，我们办理进出口空运，连接所有主要机场，提供 DDU、DDP 与 DAP 条款，并包含快递空运服务。',
+  'Through our extensive network we ship in and out, connecting all major airports, with DAP and DDP terms, including express air freight services.':
+    '依托广泛的网络，我们办理进出口空运，连接所有主要机场，提供 DAP 与 DDP 条款，并包含快递空运服务。',
   'Airport to door': '机场到门',
   'Sea': '海运',
   'FCL and LCL services': '整箱与拼箱服务',
