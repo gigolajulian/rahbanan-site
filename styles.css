@@ -93,12 +93,12 @@ p{margin:0}
 .nav__cta:hover{color:#0a1626 !important}
 
 .burger{display:none;flex:none;width:44px;height:44px;border:1px solid var(--line-2);background:none;
-  border-radius:12px;cursor:pointer;padding:0;place-items:center}
+  border-radius:12px;cursor:pointer;padding:0;place-items:center;align-content:center}
 .burger span{display:block;width:18px;height:2px;background:var(--text);margin:3px auto;
   transition:transform .3s var(--ease),opacity .2s}
-body.nav-open .burger span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+body.nav-open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
 body.nav-open .burger span:nth-child(2){opacity:0}
-body.nav-open .burger span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+body.nav-open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 
 /* ═══ hero ════════════════════════════════════════════════ */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;
@@ -175,8 +175,8 @@ section[id]{scroll-margin-top:78px}
    animated in CSS only, flipped for RTL */
 .row__anim{flex:none;width:118px;height:59px;display:block;overflow:visible}
 .row__anim *{fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.row__anim .o{fill:var(--ink-2);stroke:#8d97a5;transition:stroke .35s var(--ease)}
-.row__anim .d{stroke:#2b6cb0}
+.row__anim .o{fill:var(--ink-2);stroke:#fff;transition:stroke .35s var(--ease)}
+.row__anim .d{stroke:#aab4c2}
 .row:hover .row__anim .veh .o{stroke:var(--blue-2)}
 [dir="rtl"] .row__anim{transform:scaleX(-1)}
 
@@ -365,7 +365,7 @@ option{background:var(--ink-2)}
 
 /* ── footer ───────────────────────────────────────────────── */
 .ftr{border-top:1px solid var(--line);background:var(--ink);padding:62px 0 0}
-.ftr__in{display:grid;grid-template-columns:1.6fr 1fr 1.4fr;gap:48px;padding-bottom:44px}
+.ftr__in{display:grid;grid-template-columns:2fr .9fr 1fr .9fr 1.6fr;gap:40px;padding-bottom:44px}
 .ftr__brand{display:flex;gap:16px;align-items:flex-start}
 .ftr__brand img{width:52px;height:auto;flex:none}
 .ftr__brand p{font-size:14px;color:var(--muted);line-height:1.7}
@@ -620,3 +620,65 @@ html[lang="fa"] #trackInput,html[lang="fa"] .chip,html[lang="fa"] .res__hd h3{
 @media (max-width:560px){
   .ic-modes{grid-template-columns:1fr}
 }
+
+/* ═══ services panel in the main nav ═══ */
+.dd{position:relative}
+.dd__btn{display:inline-flex;align-items:center;gap:7px;border:0;background:none;cursor:pointer;
+  font:500 14.5px/1 var(--sans);color:var(--muted);white-space:nowrap;padding:9px 13px;border-radius:999px;
+  transition:color .2s,background .2s}
+.dd__btn:hover,.dd.open .dd__btn{color:var(--text);background:rgba(255,255,255,.06)}
+.chev{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;
+  transition:transform .25s var(--ease)}
+.dd.open .chev{transform:rotate(180deg)}
+.dd__panel{position:absolute;top:calc(100% + 16px);left:50%;z-index:2;width:680px;
+  display:grid;grid-template-columns:1fr 220px;padding:10px;
+  background:rgba(7,24,44,.98);border:1px solid var(--line-2);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  opacity:0;visibility:hidden;transform:translate(-50%,-6px);
+  transition:opacity .2s var(--ease),transform .25s var(--ease),visibility 0s .25s}
+/* bridges the gap between button and panel so the pointer can cross it */
+.dd__panel::before{content:"";position:absolute;inset:-18px 0 auto;height:18px}
+.dd.open .dd__panel{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+.dd__modes{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.nav .dd__mode{display:flex;gap:12px;padding:14px;border-radius:12px;white-space:normal;color:var(--text)}
+.dd__mode svg{flex:none;width:34px;height:34px;fill:none;stroke:#b9c3d0;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;
+  transition:stroke .2s}
+.dd__mode:hover svg{stroke:#fff}
+.dd__mode strong{display:block;font:600 15px/1.2 var(--disp)}
+.dd__mode small{display:block;color:var(--muted);font-size:12.5px;line-height:1.45;margin-top:4px}
+.dd__side{border-inline-start:1px solid var(--line);margin-inline-start:6px;padding:12px 4px 12px 14px;
+  display:flex;flex-direction:column;gap:2px}
+.dd__hd{font:600 10.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:4px 10px 10px}
+.nav .dd__side a{display:block;white-space:normal;padding:8px 10px;border-radius:9px}
+.dd__side a span{display:block;color:var(--text)}
+.dd__side a small{display:block;font-size:12px;line-height:1.4;color:var(--muted)}
+.nav a[aria-current="page"]{color:var(--text)}
+.row{scroll-margin-top:96px}
+.row__terms{text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.row__terms:hover{text-decoration-color:currentColor}
+@media (min-width:1101px) and (hover:hover){
+  .dd:not(.shut):hover .dd__panel{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+  .dd:not(.shut):hover .dd__btn{color:var(--text);background:rgba(255,255,255,.06)}
+  .dd:not(.shut):hover .chev{transform:rotate(180deg)}
+}
+/* inside the phone menu the panel becomes an accordion */
+@media (max-width:1100px){
+  .nav{max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain}
+  .dd__btn{width:100%;justify-content:space-between;padding:14px 4px;font-size:17px;border-radius:10px;color:var(--muted)}
+  .dd__panel{position:static;width:auto;transform:none;opacity:1;visibility:visible;display:none;
+    grid-template-columns:1fr;padding:0 0 6px 14px;margin-inline-start:4px;background:none;border:0;
+    border-inline-start:1px solid var(--line-2);border-radius:0;box-shadow:none}
+  .dd__panel::before{content:none}
+  .dd.open .dd__panel{display:grid;transform:none}
+  .dd__modes{grid-template-columns:1fr;gap:0}
+  .nav .dd__mode{padding:10px 4px;font-size:15.5px}
+  .dd__mode svg{display:none}
+  .dd__mode strong{font:500 15.5px/1.3 var(--sans)}
+  .dd__side{border:0;margin:0;padding:0}
+  .dd__hd{display:none}
+  .nav .dd__side a{padding:10px 4px;font-size:15.5px}
+  .dd__side a small,.dd__mode small{font-size:12.5px}
+}
+[dir="rtl"] .dd__panel{left:auto;right:50%;transform:translate(50%,-6px)}
+[dir="rtl"] .dd.open .dd__panel{transform:translate(50%,0)}
+@media (min-width:1101px) and (hover:hover){[dir="rtl"] .dd:not(.shut):hover .dd__panel{transform:translate(50%,0)}}
+@media (max-width:1100px){[dir="rtl"] .dd__panel,[dir="rtl"] .dd.open .dd__panel{transform:none}}
