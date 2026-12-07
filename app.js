@@ -24,7 +24,7 @@ const PLACES = [
            ''      = selectable in the route finder only                  */
   // id            label                        region kind      lat     lon
   ['dartford',    'Dartford, United Kingdom',   'EU', 'hub',   51.44,   0.22],
-  ['sofia',       'Sofia, Bulgaria',            'EU', 'hub',   42.70,  23.32],
+  ['sofia',       'Sofia, Bulgaria',            'EU', 'point',   42.70,  23.32],
   ['nurnberg',    'Nürnberg, Germany',          'EU', 'hub',   49.45,  11.08],
   ['milan',       'Milan, Italy',               'EU', 'hub',   45.46,   9.19],
   ['vienna',      'Vienna, Austria',            'EU', 'hub',   48.21,  16.37],
@@ -67,7 +67,7 @@ const LANES = {
   'IR|WW': { land: null,        rail: null,         air: '3–6 days',  sea: '25–40 days',
              note: 'FCL and LCL direct through major lines, or NVO, with no cross-stuffing of goods.' },
   'EU|WW': { land: null,        rail: null,         air: '2–5 days',  sea: '20–35 days',
-             note: 'Airport-to-door with DDU and DDP, or port-to-port by sea.' },
+             note: 'Airport-to-door with DAP and DDP, or port-to-port by sea.' },
   'TR|WW': { land: null,        rail: null,         air: '2–5 days',  sea: '18–30 days',
              note: 'Consolidated in Istanbul for onward European or Iranian delivery.' },
   'TR|TR': { land: '1–3 days',  rail: '2–4 days',   air: '1 day',     sea: null,
@@ -96,7 +96,7 @@ const LANE_OVERRIDES = {
 const MODES = [
   ['land', 'Land', 'FTL &amp; LTL road freight'],
   ['rail', 'Rail', 'Multimodal land bridge'],
-  ['air',  'Air',  'DDU &amp; DDP air freight'],
+  ['air',  'Air',  'DAP &amp; DDP air freight'],
   ['sea',  'Sea',  'FCL &amp; LCL ocean freight'],
 ];
 
@@ -458,18 +458,25 @@ function worldMap(cv) {
     labels.sort((a, b) => (b.near - a.near) || (b.hq - a.hq) || (b.own - a.own));
     for (const l of labels) {
       const w = ctx.measureText(l.name).width, h = fs + 2, y = l.P.y - h / 2;
-      let x = l.P.x + gap, align = 'left', box = { x, y, w, h };
-      if (x + w > W - 6 || !clear(box, l.dot)) {          // try the other side
-        x = l.P.x - gap; align = 'right'; box = { x: x - w, y, w, h };
-        if (box.x < 6 || (!clear(box, l.dot) && !l.near && !l.hq)) continue;
-      }
-      placed.push(box);
-      ctx.textAlign = align;
+      // right, left, then above and below: a node squeezed between two
+      // neighbours on the corridor (Khorgos) still gets its name. Phones keep
+      // to the two sides, so their map stays calm.
+      const spots = [
+        { box: { x: l.P.x + gap, y, w, h },             tx: l.P.x + gap, ty: l.P.y + fs * .36, align: 'left' },
+        { box: { x: l.P.x - gap - w, y, w, h },         tx: l.P.x - gap, ty: l.P.y + fs * .36, align: 'right' },
+        { box: { x: l.P.x - w / 2, y: y - h - 4, w, h }, tx: l.P.x, ty: l.P.y + fs * .36 - h - 4, align: 'center' },
+        { box: { x: l.P.x - w / 2, y: y + h + 4, w, h }, tx: l.P.x, ty: l.P.y + fs * .36 + h + 4, align: 'center' },
+      ].slice(0, small ? 2 : 4).filter(s => s.box.x >= 6 && s.box.x + w <= W - 6 && s.box.y >= 4);
+      let spot = spots.find(s => clear(s.box, l.dot));
+      if (!spot && (l.near || l.hq)) spot = spots[0];     // these always get a name
+      if (!spot) continue;
+      placed.push(spot.box);
+      ctx.textAlign = spot.align;
       ctx.fillStyle = l.near ? '#e9f0f9'
                     : l.hq  ? 'rgba(233,240,249,.88)'
                     : l.own ? 'rgba(233,240,249,.62)'
                     :         'rgba(180,200,225,.46)';
-      ctx.fillText(l.name, x, l.P.y + fs * .36);
+      ctx.fillText(l.name, spot.tx, spot.ty);
     }
     ctx.globalAlpha = 1;
   }
@@ -679,7 +686,19 @@ if (window.i18n) window.i18n.on(() => {
 });
 
 /* ───────────────────────── misc ────────────────────────── */
-$('#yr').textContent = new Date().getFullYear();
+// Farsi shows the Solar Hijri year in Persian digits (e.g. ۱۴۰۵), other languages the Gregorian one
+function setYear() {
+  const now = new Date();
+  let y = now.getFullYear();
+  if (window.i18n && i18n.lang === 'fa') {
+    const part = new Intl.DateTimeFormat('en-u-ca-persian-nu-latn', { year: 'numeric' })
+      .formatToParts(now).find(p => p.type === 'year');
+    if (part) y = i18n.num(part.value);              // Persian digits: ۱۴۰۵
+  }
+  $('#yr').textContent = y;
+}
+setYear();
+if (window.i18n) i18n.on(setYear);
 
 /* ═══ self-check ═══════════════════════════════════════════
    Run  __check()  in the console. Fails loudly if the lane

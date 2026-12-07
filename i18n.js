@@ -26,13 +26,13 @@ const FA = {
   'Find a route': 'یافتن مسیر',
   'Track': 'رهگیری',
   'Contact': 'تماس',
-  'Get a quote': 'دریافت نرخ',
+  'Get a quote': 'دریافت نرخ حمل',
 
   /* ── hero ── */
   'Transport': 'حمل‌ونقل',
   'is': 'است',
   'art.': 'هنر',
-  'Over 50 years of excellency.': 'بیش از ۵۰ سال سرآمدی.',
+  'Over 50 years of excellency.': 'بیش از ۵۰ سال حضور فعال.',
   'Track a shipment': 'رهگیری محموله',
   'Move your cursor across the map': 'نشانگر را روی نقشه حرکت دهید',
   'Years of trade': 'سال فعالیت',
@@ -42,30 +42,29 @@ const FA = {
   'Global': 'جهانی',
 
   /* ── services ── */
-  'Four modes, one file number.': 'چهار شیوهٔ حمل، یک شماره پرونده.',
-  'Every shipment gets one file number. Booking, customs, delivery and tracking all sit under it.':
-    'هر محموله یک شماره پرونده می‌گیرد. رزرو، گمرک، تحویل و رهگیری همه زیر همان شماره است.',
+  'Various modes of transport.': 'شیوه‌های گوناگون حمل‌ونقل.',
+  'Land, rail, air, sea and multimodal.': 'زمینی، ریلی، هوایی، دریایی و چندوجهی.',
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
-  'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
-    'سراسر اروپا را با هاب‌هایی در دارتفورد، صوفیه، نورنبرگ، وین، میلان و استانبول پوشش می‌دهیم، با پوشش کامل کشورهای اروپایی، چین و کشورهای مشترک‌المنافع، و ارائهٔ سرویس‌های FTL و LTL و نیز سرویس‌های چندوجهی.',
+  'We cover Europe, with hubs in Dartford, Nürnberg, Vienna, Milan, Sofia and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
+    'سراسر اروپا را با هاب‌هایی در دارتفورد، نورنبرگ، وین، میلان، صوفیه و استانبول پوشش می‌دهیم، با پوشش کامل کشورهای اروپایی، چین و کشورهای مشترک‌المنافع، و ارائهٔ سرویس‌های FTL و LTL و همچنین سرویس‌های چندوجهی.',
   'Daily departures': 'حرکت روزانه',
   'Rail': 'ریلی',
-  'Multimodal land-bridge services': 'سرویس‌های پل زمینی چندوجهی',
+  'Cargo rail services': 'خدمات حمل ریلی بار',
   'We handle rail shipments mainly from Turkey and China, conventionally and containerised, and also combined multimodal services.':
-    'حمل ریلی را عمدتاً از ترکیه و چین، به‌صورت متعارف و کانتینری، و نیز سرویس‌های ترکیبی چندوجهی انجام می‌دهیم.',
+    'حمل ریلی را عمدتاً از ترکیه و چین، به‌صورت فله و کانتینری، و همچنین سرویس‌های ترکیبی چندوجهی انجام می‌دهیم.',
   'Containerised': 'کانتینری',
-  'Conventional': 'متعارف',
+  'Conventional': 'فله',
   'Land bridge': 'پل زمینی',
   'Air': 'هوایی',
-  'Reliable air freight handling': 'حمل هوایی مطمئن',
-  'Through our extensive network we ship in and out, connecting all major airports, with DDU, DDP and DAP terms, including express air freight services.':
-    'از طریق شبکهٔ گستردهٔ خود، واردات و صادرات را با اتصال به همهٔ فرودگاه‌های اصلی و با شرایط DDU، DDP و DAP، از جمله سرویس‌های هوایی اکسپرس، انجام می‌دهیم.',
+  'Reliable air freight services': 'خدمات حمل هوایی مطمئن',
+  'Through our extensive network we ship in and out, connecting all major airports, with DAP and DDP terms, including express air freight services.':
+    'از طریق شبکهٔ گستردهٔ خود، واردات و صادرات را با اتصال به همهٔ فرودگاه‌های اصلی و با شرایط DAP و DDP، از جمله سرویس‌های هوایی اکسپرس، انجام می‌دهیم.',
   'Airport to door': 'فرودگاه تا درب',
   'Sea': 'دریایی',
   'FCL and LCL services': 'سرویس‌های FCL و LCL',
   'We offer worldwide coverage: direct through major shipping lines, and indirect via NVO services, to and from Iranian ports.':
-    'پوشش جهانی ارائه می‌دهیم: مستقیم از طریق خطوط کشتیرانی اصلی و غیرمستقیم از طریق سرویس‌های NVO، از و به بنادر ایران.',
+    'پوشش جهانی: مستقیم از طریق خطوط کشتیرانی اصلی و غیرمستقیم از طریق سرویس‌های NVO، از و به بنادر ایران.',
   'No cross-stuffing': 'بدون تخلیهٔ مجدد',
   'Coverage': 'پوشش', 'Departures': 'حرکت', 'Service': 'سرویس', 'Cargo': 'نوع بار',
   'Terms': 'شرایط', 'Via': 'از طریق',
@@ -73,18 +72,18 @@ const FA = {
   'Weekly': 'هفتگی',
   'FTL · LTL · Reefer & DG': 'FTL · LTL · یخچالی و کالای خطرناک',
   'Türkiye · China → Iran': 'ترکیه · چین ← ایران',
-  'Containerised · Conventional': 'کانتینری · متعارف',
+  'Containerised · Conventional': 'کانتینری · فله',
   'Multimodal · Combined': 'چندوجهی · ترکیبی',
   'All major airports': 'همهٔ فرودگاه‌های اصلی',
   'Global, to and from Iranian ports': 'جهانی، از و به بنادر ایران',
-  'DDU · DDP · DAP': 'DDU · DDP · DAP',
+  'DAP · DDP': 'DAP · DDP',
   'Import · Export · Reefer & DG': 'واردات · صادرات · یخچالی و کالای خطرناک',
   'Direct lines · NVO': 'خطوط مستقیم · NVO',
   'FCL · LCL · Reefer & DG': 'FCL · LCL · یخچالی و کالای خطرناک',
 
   /* ── route finder ── */
   'Route & service finder': 'یافتن مسیر و سرویس',
-  'Tell us about your requirement.': 'درباره نیاز خود به ما بگویید.',
+  'Tell us about your requirement.': 'ما را از نیازهای مورد نظر خود مطلع فرمایید.',
   'Origin': 'مبدأ',
   'Destination': 'مقصد',
   'Show routes': 'نمایش مسیرها',
@@ -93,7 +92,7 @@ const FA = {
   'On request': 'بنا به درخواست',
   'FTL & LTL road freight': 'حمل جاده‌ای FTL و LTL',
   'Multimodal land bridge': 'پل زمینی چندوجهی',
-  'DDU & DDP air freight': 'حمل هوایی DDU و DDP',
+  'DAP & DDP air freight': 'حمل هوایی DAP و DDP',
   'FCL & LCL ocean freight': 'حمل دریایی FCL و LCL',
   'Origin and destination are the same. Pick two different places.':
     'مبدأ و مقصد یکسان هستند. دو مکان متفاوت انتخاب کنید.',
@@ -107,15 +106,15 @@ const FA = {
   'Our Istanbul hub consolidates for onward movement east.':
     'هاب استانبول ما بارها را برای حرکت به سمت شرق تجمیع می‌کند.',
   'Conventional and containerised rail, plus combined multimodal.':
-    'ریل متعارف و کانتینری، به‌همراه سرویس ترکیبی چندوجهی.',
+    'ریل فله و کانتینری، به‌همراه سرویس ترکیبی چندوجهی.',
   'FTL and LTL between our own hubs, at daily intervals.':
     'FTL و LTL میان هاب‌های خودمان، در فواصل روزانه.',
   'Domestic haulage and customs clearance handled by the Tehran office.':
     'حمل داخلی و ترخیص گمرکی توسط دفتر تهران انجام می‌شود.',
   'FCL and LCL direct through major lines, or NVO, with no cross-stuffing of goods.':
     'FCL و LCL مستقیم از خطوط اصلی یا از طریق NVO، بدون تخلیهٔ مجدد کالا.',
-  'Airport-to-door with DDU and DDP, or port-to-port by sea.':
-    'فرودگاه تا درب با DDU و DDP، یا بندر تا بندر از راه دریا.',
+  'Airport-to-door with DAP and DDP, or port-to-port by sea.':
+    'فرودگاه تا درب با DAP و DDP، یا بندر تا بندر از راه دریا.',
   'Consolidated in Istanbul for onward European or Iranian delivery.':
     'تجمیع در استانبول برای تحویل در اروپا یا ایران.',
   'Domestic Turkish haulage, feeding our Istanbul consolidation.':
@@ -135,22 +134,22 @@ const FA = {
 
   /* ── network ── */
   'Our own hubs.':
-    'هاب‌های خودمان.',
-  'Six hubs in Europe consolidate cargo for the corridor through Istanbul into Iran. LTL leaves each hub weekly.':
-    'شش هاب در اروپا بار را برای کریدور از استانبول به ایران تجمیع می‌کنند. حمل LTL هفتگی از هر هاب حرکت می‌کند.',
-  'Head office is in Tehran. The team that books the space also handles customs and all kinds of customer requirements.':
-    'دفتر مرکزی در تهران است. تیمی که جا رزرو می‌کند، گمرک و هر نوع نیاز مشتری را هم انجام می‌دهد.',
+    'هاب‌های اصلی.',
+  'Five hubs in Europe consolidate cargo for the corridor through Turkey into Iran. LTL leaves each hub weekly.':
+    'پنج هاب در اروپا بار را تجمیع کرده و از طریق ترکیه به ایران حمل می‌کنند. حمل LTL از هر هاب به‌صورت هفتگی انجام می‌گردد.',
+  'Head office is in Tehran. The team that books the space also provides for all kinds of customer requirements.':
+    'دفتر مرکزی ما در تهران است. همان تیمی که رزرو بار را انجام می‌دهد، همهٔ نیازهای مشتری را هم پیگیری می‌کند.',
   'Talk to the Tehran desk': 'تماس با دفتر تهران',
   'Copy address': 'کپی نشانی',
   'Copied': 'کپی شد',
   'Head office': 'دفتر مرکزی',
 
   /* ── track & trace ── */
-  'Track & trace': 'رهگیری محموله',
+  'Track & trace': 'پیگیری بار',
   'Track a shipment.':
     'رهگیری محموله.',
   'Search by bill of lading, container or truck number, or by our file number.':
-    'با شمارهٔ بارنامه، کانتینر یا کامیون، یا با شمارهٔ پروندهٔ ما جست‌وجو کنید.',
+    'با شمارهٔ بارنامه، کانتینر یا کامیون، یا با شمارهٔ پرونده جست‌وجو کنید.',
   'CNTR / Truck': 'کانتینر / کامیون',
   'File no.': 'شماره پرونده',
   'Reference number': 'شمارهٔ مرجع',
@@ -199,7 +198,7 @@ const FA = {
   'Rahbanan International Transport Co. Ltd.': 'شرکت حمل‌ونقل بین‌المللی رهبانان (مسئولیت محدود)',
 
   /* ── quote form ── */
-  'Receive a quote for your shipment.': 'برای محمولهٔ خود نرخ بگیرید.',
+  'Receive a quote for your shipment.': 'دریافت نرخ مناسب برای مسیرهای مختلف.',
   'Contact details and route are required. Everything else helps us quote it accurately.':
     'اطلاعات تماس و مسیر الزامی است. بقیهٔ موارد به ما کمک می‌کند دقیق‌تر نرخ بدهیم.',
   'Contact information': 'اطلاعات تماس',
@@ -232,7 +231,7 @@ const FA = {
   'Contact us': 'تماس با ما',
   'Tehran head office.': 'دفتر مرکزی تهران.',
   'Telephone': 'تلفن',
-  'Iran Standard Time, UTC+3:30': 'به وقت رسمی ایران، UTC+۳:۳۰',
+  'Iran Standard Time, UTC+3:30': 'به وقت رسمی ایران (۳:۳۰ ساعت جلوتر از گرینویچ)',
   'Email': 'ایمیل',
   'Location': 'نشانی',
   '95 North Kheradmand Ave': 'خیابان خردمند شمالی، پلاک ۹۵',
@@ -304,25 +303,24 @@ const ZH = {
   'Global': '全球',
 
   /* ── services ── */
-  'Four modes, one file number.': '四种方式，一个档案号。',
-  'Every shipment gets one file number. Booking, customs, delivery and tracking all sit under it.':
-    '每批货物只有一个档案号。订舱、清关、交付和追踪都在这个号码之下。',
+  'Various modes of transport.': '多种运输方式。',
+  'Land, rail, air, sea and multimodal.': '陆运、铁路、空运、海运及多式联运。',
   'Land': '陆运',
   'FTL and LTL loads through Europe': '欧洲全境的整车与零担运输',
-  'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
-    '我们覆盖欧洲，在达特福德、索非亚、纽伦堡、维也纳、米兰和伊斯坦布尔设有枢纽，全面覆盖欧洲各国、中国与独联体国家，提供整车与零担服务以及多式联运服务。',
+  'We cover Europe, with hubs in Dartford, Nürnberg, Vienna, Milan, Sofia and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
+    '我们覆盖欧洲，在达特福德、纽伦堡、维也纳、米兰、索非亚和伊斯坦布尔设有枢纽，全面覆盖欧洲各国、中国与独联体国家，提供整车与零担服务以及多式联运服务。',
   'Daily departures': '每日发运',
   'Rail': '铁路',
-  'Multimodal land-bridge services': '多式联运陆桥服务',
+  'Cargo rail services': '铁路货运服务',
   'We handle rail shipments mainly from Turkey and China, conventionally and containerised, and also combined multimodal services.':
     '我们主要承办来自土耳其和中国的铁路运输，包括散货与集装箱，以及多式联运组合服务。',
   'Containerised': '集装箱',
   'Conventional': '散货',
   'Land bridge': '陆桥',
   'Air': '空运',
-  'Reliable air freight handling': '可靠的空运操作',
-  'Through our extensive network we ship in and out, connecting all major airports, with DDU, DDP and DAP terms, including express air freight services.':
-    '依托广泛的网络，我们办理进出口空运，连接所有主要机场，提供 DDU、DDP 与 DAP 条款，并包含快递空运服务。',
+  'Reliable air freight services': '可靠的空运服务',
+  'Through our extensive network we ship in and out, connecting all major airports, with DAP and DDP terms, including express air freight services.':
+    '依托广泛的网络，我们办理进出口空运，连接所有主要机场，提供 DAP 与 DDP 条款，并包含快递空运服务。',
   'Airport to door': '机场到门',
   'Sea': '海运',
   'FCL and LCL services': '整箱与拼箱服务',
@@ -339,7 +337,7 @@ const ZH = {
   'Multimodal · Combined': '多式联运 · 组合运输',
   'All major airports': '所有主要机场',
   'Global, to and from Iranian ports': '全球，往返伊朗港口',
-  'DDU · DDP · DAP': 'DDU · DDP · DAP',
+  'DAP · DDP': 'DAP · DDP',
   'Import · Export · Reefer & DG': '进口 · 出口 · 冷藏与危险品',
   'Direct lines · NVO': '直航船公司 · 无船承运人',
   'FCL · LCL · Reefer & DG': '整箱 · 拼箱 · 冷藏与危险品',
@@ -355,7 +353,7 @@ const ZH = {
   'On request': '按需提供',
   'FTL & LTL road freight': '整车与零担公路运输',
   'Multimodal land bridge': '多式联运陆桥',
-  'DDU & DDP air freight': 'DDU 与 DDP 空运',
+  'DAP & DDP air freight': 'DAP 与 DDP 空运',
   'FCL & LCL ocean freight': '整箱与拼箱海运',
   'Origin and destination are the same. Pick two different places.':
     '起点与终点相同。请选择两个不同的地点。',
@@ -376,8 +374,8 @@ const ZH = {
     '境内运输和清关由德黑兰办公室办理。',
   'FCL and LCL direct through major lines, or NVO, with no cross-stuffing of goods.':
     '整箱与拼箱通过主要船公司直航或无船承运人运输，货物不换箱。',
-  'Airport-to-door with DDU and DDP, or port-to-port by sea.':
-    'DDU 与 DDP 机场到门空运，或港到港海运。',
+  'Airport-to-door with DAP and DDP, or port-to-port by sea.':
+    'DAP 与 DDP 机场到门空运，或港到港海运。',
   'Consolidated in Istanbul for onward European or Iranian delivery.':
     '在伊斯坦布尔集拼，继而送达欧洲或伊朗。',
   'Domestic Turkish haulage, feeding our Istanbul consolidation.':
@@ -398,10 +396,10 @@ const ZH = {
   /* ── network ── */
   'Our own hubs.':
     '我们的自有枢纽。',
-  'Six hubs in Europe consolidate cargo for the corridor through Istanbul into Iran. LTL leaves each hub weekly.':
-    '欧洲六个枢纽为经伊斯坦布尔进入伊朗的通道集货。零担每周从各枢纽发出。',
-  'Head office is in Tehran. The team that books the space also handles customs and all kinds of customer requirements.':
-    '总部设在德黑兰。负责订舱的团队同时办理清关以及各类客户需求。',
+  'Five hubs in Europe consolidate cargo for the corridor through Turkey into Iran. LTL leaves each hub weekly.':
+    '欧洲五个枢纽为经土耳其进入伊朗的通道集货。零担每周从各枢纽发出。',
+  'Head office is in Tehran. The team that books the space also provides for all kinds of customer requirements.':
+    '总部设在德黑兰。负责订舱的团队同时满足客户的各类需求。',
   'Talk to the Tehran desk': '联系德黑兰团队',
   'Copy address': '复制地址',
   'Copied': '已复制',
