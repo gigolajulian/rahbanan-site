@@ -50,7 +50,7 @@ const FA = {
     'سراسر اروپا را با هاب‌هایی در دارتفورد، نورنبرگ، وین، میلان، صوفیه و استانبول پوشش می‌دهیم، با پوشش کامل کشورهای اروپایی، چین و کشورهای مشترک‌المنافع، و ارائهٔ سرویس‌های FTL و LTL و نیز سرویس‌های چندوجهی.',
   'Daily departures': 'حرکت روزانه',
   'Rail': 'ریلی',
-  'Multimodal land-bridge services': 'سرویس‌های پل زمینی چندوجهی',
+  'Cargo rail services': 'خدمات حمل ریلی بار',
   'We handle rail shipments mainly from Turkey and China, conventionally and containerised, and also combined multimodal services.':
     'حمل ریلی را عمدتاً از ترکیه و چین، به‌صورت متعارف و کانتینری، و نیز سرویس‌های ترکیبی چندوجهی انجام می‌دهیم.',
   'Containerised': 'کانتینری',
@@ -311,7 +311,7 @@ const ZH = {
     '我们覆盖欧洲，在达特福德、纽伦堡、维也纳、米兰、索非亚和伊斯坦布尔设有枢纽，全面覆盖欧洲各国、中国与独联体国家，提供整车与零担服务以及多式联运服务。',
   'Daily departures': '每日发运',
   'Rail': '铁路',
-  'Multimodal land-bridge services': '多式联运陆桥服务',
+  'Cargo rail services': '铁路货运服务',
   'We handle rail shipments mainly from Turkey and China, conventionally and containerised, and also combined multimodal services.':
     '我们主要承办来自土耳其和中国的铁路运输，包括散货与集装箱，以及多式联运组合服务。',
   'Containerised': '集装箱',
