@@ -686,7 +686,19 @@ if (window.i18n) window.i18n.on(() => {
 });
 
 /* ───────────────────────── misc ────────────────────────── */
-$('#yr').textContent = new Date().getFullYear();
+// Farsi shows the Solar Hijri year in Persian digits (e.g. ۱۴۰۵), other languages the Gregorian one
+function setYear() {
+  const now = new Date();
+  let y = now.getFullYear();
+  if (window.i18n && i18n.lang === 'fa') {
+    const part = new Intl.DateTimeFormat('en-u-ca-persian-nu-latn', { year: 'numeric' })
+      .formatToParts(now).find(p => p.type === 'year');
+    if (part) y = i18n.num(part.value);              // Persian digits: ۱۴۰۵
+  }
+  $('#yr').textContent = y;
+}
+setYear();
+if (window.i18n) i18n.on(setYear);
 
 /* ═══ self-check ═══════════════════════════════════════════
    Run  __check()  in the console. Fails loudly if the lane
