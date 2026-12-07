@@ -134,7 +134,7 @@ const FA = {
 
   /* ── network ── */
   'Our own hubs.':
-    'هاب‌های خودمان.',
+    'هاب‌های اصلی.',
   'Six hubs in Europe consolidate cargo for the corridor through Istanbul into Iran. LTL leaves each hub weekly.':
     'شش هاب در اروپا بار را برای کریدور از استانبول به ایران تجمیع می‌کنند. حمل LTL هفتگی از هر هاب حرکت می‌کند.',
   'Head office is in Tehran. The team that books the space also handles customs and all kinds of customer requirements.':
