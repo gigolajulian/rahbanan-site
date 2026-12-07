@@ -69,7 +69,7 @@ Source: DOC-20261006-WA0011.pdf, 11 scanned pages. Page numbers below match the 
 ## Get a quote (p9, p10)
 
 - "helps us price it accurately" becomes "quote".
-- Incoterm menu: add FCA, EXW, CPT, FOB, FOA.
+- Incoterm menu: add FCA, EXW, CPT, FOB. (FOA left out: FOB Airport was removed from the Incoterms in 1990; FCA covers airports.)
 - Remove the line under the button: "Goes to tehran@rahbanan.com. We reply within one working day."
 
 ## Contact (p11)
