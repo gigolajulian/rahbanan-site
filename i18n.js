@@ -42,7 +42,7 @@ const FA = {
   'Global': 'جهانی',
 
   /* ── services ── */
-  'Four modes, one file number.': 'چهار شیوهٔ حمل، یک شماره پرونده.',
+  'Various modes of transport.': 'شیوه‌های گوناگون حمل‌ونقل.',
   'Every shipment gets one file number. Booking, customs, delivery and tracking all sit under it.':
     'هر محموله یک شماره پرونده می‌گیرد. رزرو، گمرک، تحویل و رهگیری همه زیر همان شماره است.',
   'Land': 'زمینی',
@@ -304,7 +304,7 @@ const ZH = {
   'Global': '全球',
 
   /* ── services ── */
-  'Four modes, one file number.': '四种方式，一个档案号。',
+  'Various modes of transport.': '多种运输方式。',
   'Every shipment gets one file number. Booking, customs, delivery and tracking all sit under it.':
     '每批货物只有一个档案号。订舱、清关、交付和追踪都在这个号码之下。',
   'Land': '陆运',
