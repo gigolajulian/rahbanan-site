@@ -198,7 +198,7 @@ const FA = {
   'Rahbanan International Transport Co. Ltd.': 'شرکت حمل‌ونقل بین‌المللی رهبانان (مسئولیت محدود)',
 
   /* ── quote form ── */
-  'Receive a quote for your shipment.': 'برای محمولهٔ خود نرخ بگیرید.',
+  'Receive a quote for your shipment.': 'دریافت نرخ مناسب برای مسیرهای مختلف.',
   'Contact details and route are required. Everything else helps us quote it accurately.':
     'اطلاعات تماس و مسیر الزامی است. بقیهٔ موارد به ما کمک می‌کند دقیق‌تر نرخ بدهیم.',
   'Contact information': 'اطلاعات تماس',
