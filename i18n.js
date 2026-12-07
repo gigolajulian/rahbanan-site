@@ -42,7 +42,7 @@ const FA = {
   'Global': 'جهانی',
 
   /* ── services ── */
-  'Transportation.': 'حمل‌ونقل.',
+  'Various modes of transport.': 'شیوه‌های گوناگون حمل‌ونقل.',
   'Land, rail, air and sea, to and from Iran.': 'زمینی، ریلی، هوایی و دریایی، از و به ایران.',
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
@@ -303,7 +303,7 @@ const ZH = {
   'Global': '全球',
 
   /* ── services ── */
-  'Transportation.': '运输。',
+  'Various modes of transport.': '多种运输方式。',
   'Land, rail, air and sea, to and from Iran.': '陆运、铁路、空运和海运，往返伊朗。',
   'Land': '陆运',
   'FTL and LTL loads through Europe': '欧洲全境的整车与零担运输',
