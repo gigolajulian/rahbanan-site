@@ -67,7 +67,7 @@ const LANES = {
   'IR|WW': { land: null,        rail: null,         air: '3–6 days',  sea: '25–40 days',
              note: 'FCL and LCL direct through major lines, or NVO, with no cross-stuffing of goods.' },
   'EU|WW': { land: null,        rail: null,         air: '2–5 days',  sea: '20–35 days',
-             note: 'Airport-to-door with DDU and DDP, or port-to-port by sea.' },
+             note: 'Airport-to-door with DAP and DDP, or port-to-port by sea.' },
   'TR|WW': { land: null,        rail: null,         air: '2–5 days',  sea: '18–30 days',
              note: 'Consolidated in Istanbul for onward European or Iranian delivery.' },
   'TR|TR': { land: '1–3 days',  rail: '2–4 days',   air: '1 day',     sea: null,
@@ -96,7 +96,7 @@ const LANE_OVERRIDES = {
 const MODES = [
   ['land', 'Land', 'FTL &amp; LTL road freight'],
   ['rail', 'Rail', 'Multimodal land bridge'],
-  ['air',  'Air',  'DDU &amp; DDP air freight'],
+  ['air',  'Air',  'DAP &amp; DDP air freight'],
   ['sea',  'Sea',  'FCL &amp; LCL ocean freight'],
 ];
 

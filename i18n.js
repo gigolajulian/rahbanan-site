@@ -92,7 +92,7 @@ const FA = {
   'On request': 'بنا به درخواست',
   'FTL & LTL road freight': 'حمل جاده‌ای FTL و LTL',
   'Multimodal land bridge': 'پل زمینی چندوجهی',
-  'DDU & DDP air freight': 'حمل هوایی DDU و DDP',
+  'DAP & DDP air freight': 'حمل هوایی DAP و DDP',
   'FCL & LCL ocean freight': 'حمل دریایی FCL و LCL',
   'Origin and destination are the same. Pick two different places.':
     'مبدأ و مقصد یکسان هستند. دو مکان متفاوت انتخاب کنید.',
@@ -106,15 +106,15 @@ const FA = {
   'Our Istanbul hub consolidates for onward movement east.':
     'هاب استانبول ما بارها را برای حرکت به سمت شرق تجمیع می‌کند.',
   'Conventional and containerised rail, plus combined multimodal.':
-    'ریل متعارف و کانتینری، به‌همراه سرویس ترکیبی چندوجهی.',
+    'ریل فله و کانتینری، به‌همراه سرویس ترکیبی چندوجهی.',
   'FTL and LTL between our own hubs, at daily intervals.':
     'FTL و LTL میان هاب‌های خودمان، در فواصل روزانه.',
   'Domestic haulage and customs clearance handled by the Tehran office.':
     'حمل داخلی و ترخیص گمرکی توسط دفتر تهران انجام می‌شود.',
   'FCL and LCL direct through major lines, or NVO, with no cross-stuffing of goods.':
     'FCL و LCL مستقیم از خطوط اصلی یا از طریق NVO، بدون تخلیهٔ مجدد کالا.',
-  'Airport-to-door with DDU and DDP, or port-to-port by sea.':
-    'فرودگاه تا درب با DDU و DDP، یا بندر تا بندر از راه دریا.',
+  'Airport-to-door with DAP and DDP, or port-to-port by sea.':
+    'فرودگاه تا درب با DAP و DDP، یا بندر تا بندر از راه دریا.',
   'Consolidated in Istanbul for onward European or Iranian delivery.':
     'تجمیع در استانبول برای تحویل در اروپا یا ایران.',
   'Domestic Turkish haulage, feeding our Istanbul consolidation.':
@@ -353,7 +353,7 @@ const ZH = {
   'On request': '按需提供',
   'FTL & LTL road freight': '整车与零担公路运输',
   'Multimodal land bridge': '多式联运陆桥',
-  'DDU & DDP air freight': 'DDU 与 DDP 空运',
+  'DAP & DDP air freight': 'DAP 与 DDP 空运',
   'FCL & LCL ocean freight': '整箱与拼箱海运',
   'Origin and destination are the same. Pick two different places.':
     '起点与终点相同。请选择两个不同的地点。',
@@ -374,8 +374,8 @@ const ZH = {
     '境内运输和清关由德黑兰办公室办理。',
   'FCL and LCL direct through major lines, or NVO, with no cross-stuffing of goods.':
     '整箱与拼箱通过主要船公司直航或无船承运人运输，货物不换箱。',
-  'Airport-to-door with DDU and DDP, or port-to-port by sea.':
-    'DDU 与 DDP 机场到门空运，或港到港海运。',
+  'Airport-to-door with DAP and DDP, or port-to-port by sea.':
+    'DAP 与 DDP 机场到门空运，或港到港海运。',
   'Consolidated in Istanbul for onward European or Iranian delivery.':
     '在伊斯坦布尔集拼，继而送达欧洲或伊朗。',
   'Domestic Turkish haulage, feeding our Istanbul consolidation.':
