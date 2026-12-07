@@ -32,7 +32,7 @@ const FA = {
   'Transport': 'حمل‌ونقل',
   'is': 'است',
   'art.': 'هنر',
-  'Over 50 years of excellency.': 'بیش از ۵۰ سال سرآمدی.',
+  'Over 50 years of excellency.': 'بیش از ۵۰ سال حضور فعال.',
   'Track a shipment': 'رهگیری محموله',
   'Move your cursor across the map': 'نشانگر را روی نقشه حرکت دهید',
   'Years of trade': 'سال فعالیت',
