@@ -145,7 +145,7 @@ const FA = {
   'Head office': 'دفتر مرکزی',
 
   /* ── track & trace ── */
-  'Track & trace': 'رهگیری محموله',
+  'Track & trace': 'پیگیری بار',
   'Track a shipment.':
     'رهگیری محموله.',
   'Search by bill of lading, container or truck number, or by our file number.':
