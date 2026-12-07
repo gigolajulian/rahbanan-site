@@ -64,7 +64,7 @@ const FA = {
   'Sea': 'دریایی',
   'FCL and LCL services': 'سرویس‌های FCL و LCL',
   'We offer worldwide coverage: direct through major shipping lines, and indirect via NVO services, to and from Iranian ports.':
-    'پوشش جهانی ارائه می‌دهیم: مستقیم از طریق خطوط کشتیرانی اصلی و غیرمستقیم از طریق سرویس‌های NVO، از و به بنادر ایران.',
+    '',   // Julian: no sea paragraph in Farsi
   'No cross-stuffing': 'بدون تخلیهٔ مجدد',
   'Coverage': 'پوشش', 'Departures': 'حرکت', 'Service': 'سرویس', 'Cargo': 'نوع بار',
   'Terms': 'شرایط', 'Via': 'از طریق',
