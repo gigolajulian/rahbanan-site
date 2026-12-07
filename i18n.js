@@ -239,6 +239,8 @@ const FA = {
   '95 North Kheradmand Ave, Karimkhan Zand Blvd, Tehran, Iran':
     'تهران، بلوار کریم‌خان زند، خیابان خردمند شمالی، پلاک ۹۵',
   'Track shipment': 'رهگیری محموله',
+  'Incoterms® 2020': 'اینکوترمز ۲۰۲۰',
+  'What the terms mean': 'معنی این اصطلاحات',
   'External links': 'پیوندهای بیرونی',
   'Int’l Transport Companies Association of Iran': 'انجمن شرکت‌های حمل‌ونقل بین‌المللی ایران',
   'Iran Ports & Maritime Organization': 'سازمان بنادر و دریانوردی ایران',
@@ -500,6 +502,8 @@ const ZH = {
   '95 North Kheradmand Ave, Karimkhan Zand Blvd, Tehran, Iran':
     '伊朗德黑兰 Karimkhan Zand 大道 North Kheradmand 大街 95 号',
   'Track shipment': '追踪货物',
+  'Incoterms® 2020': '国际贸易术语 2020',
+  'What the terms mean': '术语说明',
   'External links': '外部链接',
   'Int’l Transport Companies Association of Iran': '伊朗国际运输公司协会',
   'Iran Ports & Maritime Organization': '伊朗港口与海事组织',
