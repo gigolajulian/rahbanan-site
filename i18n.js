@@ -43,7 +43,7 @@ const FA = {
 
   /* ── services ── */
   'Various modes of transport.': 'شیوه‌های گوناگون حمل‌ونقل.',
-  'Land, rail, air and sea, to and from Iran.': 'زمینی، ریلی، هوایی و دریایی، از و به ایران.',
+  'Land, rail, air, sea and multimodal.': 'زمینی، ریلی، هوایی، دریایی و چندوجهی.',
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
@@ -304,7 +304,7 @@ const ZH = {
 
   /* ── services ── */
   'Various modes of transport.': '多种运输方式。',
-  'Land, rail, air and sea, to and from Iran.': '陆运、铁路、空运和海运，往返伊朗。',
+  'Land, rail, air, sea and multimodal.': '陆运、铁路、空运、海运及多式联运。',
   'Land': '陆运',
   'FTL and LTL loads through Europe': '欧洲全境的整车与零担运输',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
