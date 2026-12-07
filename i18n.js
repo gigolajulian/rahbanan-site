@@ -54,7 +54,7 @@ const FA = {
   'We handle rail shipments mainly from Turkey and China, conventionally and containerised, and also combined multimodal services.':
     'حمل ریلی را عمدتاً از ترکیه و چین، به‌صورت فله و کانتینری، و همچنین سرویس‌های ترکیبی چندوجهی انجام می‌دهیم.',
   'Containerised': 'کانتینری',
-  'Conventional': 'متعارف',
+  'Conventional': 'فله',
   'Land bridge': 'پل زمینی',
   'Air': 'هوایی',
   'Reliable air freight handling': 'حمل هوایی مطمئن',
@@ -72,7 +72,7 @@ const FA = {
   'Weekly': 'هفتگی',
   'FTL · LTL · Reefer & DG': 'FTL · LTL · یخچالی و کالای خطرناک',
   'Türkiye · China → Iran': 'ترکیه · چین ← ایران',
-  'Containerised · Conventional': 'کانتینری · متعارف',
+  'Containerised · Conventional': 'کانتینری · فله',
   'Multimodal · Combined': 'چندوجهی · ترکیبی',
   'All major airports': 'همهٔ فرودگاه‌های اصلی',
   'Global, to and from Iranian ports': 'جهانی، از و به بنادر ایران',
