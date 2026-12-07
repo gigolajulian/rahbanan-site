@@ -26,7 +26,7 @@ const FA = {
   'Find a route': 'یافتن مسیر',
   'Track': 'رهگیری',
   'Contact': 'تماس',
-  'Get a quote': 'دریافت نرخ',
+  'Get a quote': 'دریافت نرخ حمل',
 
   /* ── hero ── */
   'Transport': 'حمل‌ونقل',
