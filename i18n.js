@@ -43,8 +43,6 @@ const FA = {
 
   /* ── services ── */
   'Various modes of transport.': 'شیوه‌های گوناگون حمل‌ونقل.',
-  'Every shipment gets one file number. Booking, customs, delivery and tracking all sit under it.':
-    'هر محموله یک شماره پرونده می‌گیرد. رزرو، گمرک، تحویل و رهگیری همه زیر همان شماره است.',
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
@@ -305,8 +303,6 @@ const ZH = {
 
   /* ── services ── */
   'Various modes of transport.': '多种运输方式。',
-  'Every shipment gets one file number. Booking, customs, delivery and tracking all sit under it.':
-    '每批货物只有一个档案号。订舱、清关、交付和追踪都在这个号码之下。',
   'Land': '陆运',
   'FTL and LTL loads through Europe': '欧洲全境的整车与零担运输',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
