@@ -42,7 +42,7 @@ const FA = {
   'Global': 'جهانی',
 
   /* ── services ── */
-  'Various modes of transport.': 'شیوه‌های گوناگون حمل‌ونقل.',
+  'Transportation.': 'حمل‌ونقل.',
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
@@ -302,7 +302,7 @@ const ZH = {
   'Global': '全球',
 
   /* ── services ── */
-  'Various modes of transport.': '多种运输方式。',
+  'Transportation.': '运输。',
   'Land': '陆运',
   'FTL and LTL loads through Europe': '欧洲全境的整车与零担运输',
   'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
