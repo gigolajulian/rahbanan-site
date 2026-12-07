@@ -137,8 +137,8 @@ const FA = {
     'هاب‌های اصلی.',
   'Five hubs in Europe consolidate cargo for the corridor through Turkey into Iran. LTL leaves each hub weekly.':
     'پنج هاب در اروپا بار را برای کریدور از ترکیه به ایران تجمیع می‌کنند. حمل LTL هفتگی از هر هاب حرکت می‌کند.',
-  'Head office is in Tehran. The team that books the space also handles customs and all kinds of customer requirements.':
-    'دفتر مرکزی ما در تهران است. همان تیمی که رزرو بار را انجام می‌دهد، ترخیص گمرکی و سایر نیازهای مشتری را هم پیگیری می‌کند.',
+  'Head office is in Tehran. The team that books the space also provides for all kinds of customer requirements.':
+    'دفتر مرکزی ما در تهران است. همان تیمی که رزرو بار را انجام می‌دهد، همهٔ نیازهای مشتری را هم پیگیری می‌کند.',
   'Talk to the Tehran desk': 'تماس با دفتر تهران',
   'Copy address': 'کپی نشانی',
   'Copied': 'کپی شد',
@@ -398,8 +398,8 @@ const ZH = {
     '我们的自有枢纽。',
   'Five hubs in Europe consolidate cargo for the corridor through Turkey into Iran. LTL leaves each hub weekly.':
     '欧洲五个枢纽为经土耳其进入伊朗的通道集货。零担每周从各枢纽发出。',
-  'Head office is in Tehran. The team that books the space also handles customs and all kinds of customer requirements.':
-    '总部设在德黑兰。负责订舱的团队同时办理清关以及各类客户需求。',
+  'Head office is in Tehran. The team that books the space also provides for all kinds of customer requirements.':
+    '总部设在德黑兰。负责订舱的团队同时满足客户的各类需求。',
   'Talk to the Tehran desk': '联系德黑兰团队',
   'Copy address': '复制地址',
   'Copied': '已复制',
