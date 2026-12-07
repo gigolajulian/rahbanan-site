@@ -46,8 +46,8 @@ const FA = {
   'Land, rail, air, sea and multimodal.': 'زمینی، ریلی، هوایی، دریایی و چندوجهی.',
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
-  'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
-    'سراسر اروپا را با هاب‌هایی در دارتفورد، صوفیه، نورنبرگ، وین، میلان و استانبول پوشش می‌دهیم، با پوشش کامل کشورهای اروپایی، چین و کشورهای مشترک‌المنافع، و ارائهٔ سرویس‌های FTL و LTL و نیز سرویس‌های چندوجهی.',
+  'We cover Europe, with hubs in Dartford, Nürnberg, Vienna, Milan, Sofia and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
+    'سراسر اروپا را با هاب‌هایی در دارتفورد، نورنبرگ، وین، میلان، صوفیه و استانبول پوشش می‌دهیم، با پوشش کامل کشورهای اروپایی، چین و کشورهای مشترک‌المنافع، و ارائهٔ سرویس‌های FTL و LTL و نیز سرویس‌های چندوجهی.',
   'Daily departures': 'حرکت روزانه',
   'Rail': 'ریلی',
   'Multimodal land-bridge services': 'سرویس‌های پل زمینی چندوجهی',
@@ -307,8 +307,8 @@ const ZH = {
   'Land, rail, air, sea and multimodal.': '陆运、铁路、空运、海运及多式联运。',
   'Land': '陆运',
   'FTL and LTL loads through Europe': '欧洲全境的整车与零担运输',
-  'We cover Europe, with hubs in Dartford, Sofia, Nürnberg, Vienna, Milan and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
-    '我们覆盖欧洲，在达特福德、索非亚、纽伦堡、维也纳、米兰和伊斯坦布尔设有枢纽，全面覆盖欧洲各国、中国与独联体国家，提供整车与零担服务以及多式联运服务。',
+  'We cover Europe, with hubs in Dartford, Nürnberg, Vienna, Milan, Sofia and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
+    '我们覆盖欧洲，在达特福德、纽伦堡、维也纳、米兰、索非亚和伊斯坦布尔设有枢纽，全面覆盖欧洲各国、中国与独联体国家，提供整车与零担服务以及多式联运服务。',
   'Daily departures': '每日发运',
   'Rail': '铁路',
   'Multimodal land-bridge services': '多式联运陆桥服务',
