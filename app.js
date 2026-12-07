@@ -24,7 +24,7 @@ const PLACES = [
            ''      = selectable in the route finder only                  */
   // id            label                        region kind      lat     lon
   ['dartford',    'Dartford, United Kingdom',   'EU', 'hub',   51.44,   0.22],
-  ['sofia',       'Sofia, Bulgaria',            'EU', 'hub',   42.70,  23.32],
+  ['sofia',       'Sofia, Bulgaria',            'EU', 'point',   42.70,  23.32],
   ['nurnberg',    'Nürnberg, Germany',          'EU', 'hub',   49.45,  11.08],
   ['milan',       'Milan, Italy',               'EU', 'hub',   45.46,   9.19],
   ['vienna',      'Vienna, Austria',            'EU', 'hub',   48.21,  16.37],
