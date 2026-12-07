@@ -47,7 +47,7 @@ const FA = {
   'Land': 'زمینی',
   'FTL and LTL loads through Europe': 'بارهای FTL و LTL در سراسر اروپا',
   'We cover Europe, with hubs in Dartford, Nürnberg, Vienna, Milan, Sofia and Istanbul, with full coverage of European countries, China and the CIS, providing FTL and LTL services as well as multimodal services.':
-    'سراسر اروپا را با هاب‌هایی در دارتفورد، نورنبرگ، وین، میلان، صوفیه و استانبول پوشش می‌دهیم، با پوشش کامل کشورهای اروپایی، چین و کشورهای مشترک‌المنافع، و ارائهٔ سرویس‌های FTL و LTL و نیز سرویس‌های چندوجهی.',
+    'سراسر اروپا را با هاب‌هایی در دارتفورد، نورنبرگ، وین، میلان، صوفیه و استانبول پوشش می‌دهیم، با پوشش کامل کشورهای اروپایی، چین و کشورهای مشترک‌المنافع، و ارائهٔ سرویس‌های FTL و LTL و همچنین سرویس‌های چندوجهی.',
   'Daily departures': 'حرکت روزانه',
   'Rail': 'ریلی',
   'Cargo rail services': 'خدمات حمل ریلی بار',
