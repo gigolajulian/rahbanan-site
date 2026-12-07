@@ -83,7 +83,7 @@ const FA = {
 
   /* ── route finder ── */
   'Route & service finder': 'یافتن مسیر و سرویس',
-  'Tell us about your requirement.': 'ما را از نیازهای مورد نظر مطلع فرمایید.',
+  'Tell us about your requirement.': 'ما را از نیازهای مورد نظر خود مطلع فرمایید.',
   'Origin': 'مبدأ',
   'Destination': 'مقصد',
   'Show routes': 'نمایش مسیرها',
