@@ -231,7 +231,7 @@ const FA = {
   'Contact us': 'تماس با ما',
   'Tehran head office.': 'دفتر مرکزی تهران.',
   'Telephone': 'تلفن',
-  'Iran Standard Time, UTC+3:30': 'به وقت رسمی ایران، \u2066UTC+۳:۳۰\u2069',
+  'Iran Standard Time, UTC+3:30': 'به وقت رسمی ایران',
   'Email': 'ایمیل',
   'Location': 'نشانی',
   '95 North Kheradmand Ave': 'خیابان خردمند شمالی، پلاک ۹۵',
