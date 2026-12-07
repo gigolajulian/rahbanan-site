@@ -135,8 +135,8 @@ const FA = {
   /* ── network ── */
   'Our own hubs.':
     'هاب‌های اصلی.',
-  'Six hubs in Europe consolidate cargo for the corridor through Istanbul into Iran. LTL leaves each hub weekly.':
-    'شش هاب در اروپا بار را برای کریدور از استانبول به ایران تجمیع می‌کنند. حمل LTL هفتگی از هر هاب حرکت می‌کند.',
+  'Five hubs in Europe consolidate cargo for the corridor through Turkey into Iran. LTL leaves each hub weekly.':
+    'پنج هاب در اروپا بار را برای کریدور از ترکیه به ایران تجمیع می‌کنند. حمل LTL هفتگی از هر هاب حرکت می‌کند.',
   'Head office is in Tehran. The team that books the space also handles customs and all kinds of customer requirements.':
     'دفتر مرکزی ما در تهران است. همان تیمی که رزرو بار را انجام می‌دهد، ترخیص گمرکی و سایر نیازهای مشتری را هم پیگیری می‌کند.',
   'Talk to the Tehran desk': 'تماس با دفتر تهران',
@@ -396,8 +396,8 @@ const ZH = {
   /* ── network ── */
   'Our own hubs.':
     '我们的自有枢纽。',
-  'Six hubs in Europe consolidate cargo for the corridor through Istanbul into Iran. LTL leaves each hub weekly.':
-    '欧洲六个枢纽为经伊斯坦布尔进入伊朗的通道集货。零担每周从各枢纽发出。',
+  'Five hubs in Europe consolidate cargo for the corridor through Turkey into Iran. LTL leaves each hub weekly.':
+    '欧洲五个枢纽为经土耳其进入伊朗的通道集货。零担每周从各枢纽发出。',
   'Head office is in Tehran. The team that books the space also handles customs and all kinds of customer requirements.':
     '总部设在德黑兰。负责订舱的团队同时办理清关以及各类客户需求。',
   'Talk to the Tehran desk': '联系德黑兰团队',
