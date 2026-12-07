@@ -646,6 +646,14 @@ document.addEventListener('click', e => {
   if (a) $('#qMode').value = a.dataset.quoteMode;
 });
 
+/* the Incoterms page links here with ?incoterm=FCA: arrive with that term chosen */
+const ic = new URLSearchParams(location.search).get('incoterm');
+if (ic && /^[A-Z]{3}$/.test(ic)) {
+  const sel = $('#qIncoterm');
+  if (![...sel.options].some(o => o.value === ic)) sel.add(new Option(ic));
+  sel.value = ic;
+}
+
 /* ───────────────────────── quote form ──────────────────── */
 /* No backend needed: compose a complete mail to the Tehran desk.
    ponytail: swap for a POST when you have somewhere to post to. */
