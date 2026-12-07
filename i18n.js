@@ -136,7 +136,7 @@ const FA = {
   'Our own hubs.':
     'هاب‌های اصلی.',
   'Five hubs in Europe consolidate cargo for the corridor through Turkey into Iran. LTL leaves each hub weekly.':
-    'پنج هاب در اروپا بار را برای کریدور از ترکیه به ایران تجمیع می‌کنند. حمل LTL هفتگی از هر هاب حرکت می‌کند.',
+    'پنج هاب در اروپا بار را تجمیع کرده و از طریق ترکیه به ایران حمل می‌کنند. حمل LTL هفتگی از هر هاب حرکت می‌کند.',
   'Head office is in Tehran. The team that books the space also provides for all kinds of customer requirements.':
     'دفتر مرکزی ما در تهران است. همان تیمی که رزرو بار را انجام می‌دهد، همهٔ نیازهای مشتری را هم پیگیری می‌کند.',
   'Talk to the Tehran desk': 'تماس با دفتر تهران',
