@@ -149,7 +149,7 @@ const FA = {
   'Track a shipment.':
     'رهگیری محموله.',
   'Search by bill of lading, container or truck number, or by our file number.':
-    'با شمارهٔ بارنامه، کانتینر یا کامیون، یا با شمارهٔ پروندهٔ ما جست‌وجو کنید.',
+    'با شمارهٔ بارنامه، کانتینر یا کامیون، یا با شمارهٔ پرونده جست‌وجو کنید.',
   'CNTR / Truck': 'کانتینر / کامیون',
   'File no.': 'شماره پرونده',
   'Reference number': 'شمارهٔ مرجع',
